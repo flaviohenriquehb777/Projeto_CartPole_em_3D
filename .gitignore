@@ -1,1 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# --- Notebooks ---
 .ipynb_checkpoints/
+
+# --- Artefatos gerados (reproduzíveis via pipeline) ---
+/reports/
+/media/debug_*
+
+# --- Sistema / editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Credenciais (nunca versionar) ---
+.env
+.env.*
+*.key
