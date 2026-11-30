@@ -17,11 +17,9 @@
 
 <div align="center">
 
-<a href="media/cartpole3d_ppo_vs_random.mp4">
-  <img src="media/cartpole3d_poster.png" alt="CartPole 3D — agente PPO vs. agente aleatório" width="820" style="border-radius: 30px;" />
-</a>
+<img src="media/cartpole3d_preview.gif" alt="CartPole 3D — agente PPO vs. agente aleatório (split-screen)" width="640" />
 
-<sub>Clique na imagem para assistir ao vídeo final (MP4, 1080×1080, 10 s a 50 fps)</sub>
+<sub>Prévia animada (GIF), reproduzida automaticamente pelo GitHub — sem clique necessário. O vídeo completo em alta resolução está em <a href="media/cartpole3d_ppo_vs_random.mp4">MP4 1080×1080, 50 fps, 10 s</a>.</sub>
 
 </div>
 
@@ -84,8 +82,8 @@ Projeto_CartPole_em_3D/
 │       └── ci.yml               # Lint (ruff) + testes (pytest) em cada push/PR
 ├── media/                       # Entregáveis visuais (prontos para publicação)
 │   ├── cartpole3d_ppo_vs_random.mp4   # Vídeo final 1080×1080
-│   ├── cartpole3d_preview.gif         # Pré-visualização para o README
-│   ├── cartpole3d_poster.png          # Frame de capa (clicável)
+│   ├── cartpole3d_preview.gif         # Prévia animada exibida no topo do README
+│   ├── cartpole3d_poster.png          # Frame de capa estático
 │   └── learning_curve.png             # Curva de aprendizado do PPO
 ├── models/
 │   └── ppo_cartpole3d.zip       # Agente PPO treinado (semente 42)
@@ -204,10 +202,6 @@ O agente aleatório colapsa em poucos passos (média de ~20) — ou seja, o pên
 
 <p align="center">
   <img src="media/learning_curve.png" alt="Curva de aprendizado do PPO" width="780" style="border-radius: 16px;" />
-</p>
-
-<p align="center">
-  <img src="media/cartpole3d_preview.gif" alt="Pré-visualização da animação split-screen" width="640" />
 </p>
 
 ## Tecnologias
